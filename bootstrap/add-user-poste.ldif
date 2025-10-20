@@ -1,0 +1,8 @@
+dn: uid=walid,ou=People,dc=example,dc=org
+objectClass: inetOrgPerson
+sn: Tem
+givenName: walid
+cn: walid Tem
+uid: walid
+mail: walid@example.org
+userPassword: password

@@ -1,0 +1,21 @@
+<div>
+  <h2>- Application 2 -  Test OIDC with LemonLDAP::NG SSO  -</h2>
+</div>
+<div>
+  <div *ngIf="!oauthService.hasValidAccessToken()">
+    <button (click)="login()">LOGIN</button>
+  </div>
+  <div *ngIf="oauthService.hasValidAccessToken()" style="display: flex; gap: 10px; margin-bottom: 10px;">
+    <button (click)="getHelloText()">GET HELLO TEXT</button>
+    <button (click)="logout()">LOGOUT</button>
+  </div>
+</div>
+<div *ngIf="oauthService.hasValidAccessToken()">
+  <p>{{ helloText }}</p>
+  <ul>
+    <li *ngFor="let key of claims | keyvalue">
+      {{ key.key }}: {{ key.value }}
+    </li>
+  </ul>
+</div>
+
